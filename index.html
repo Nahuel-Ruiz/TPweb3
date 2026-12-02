@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <link rel="stylesheet" href="estilos.css">
+    <title>¡PARA AYER! - TP Final Parte 3</title>
+</head>
+<body>
+    <header class="barra">
+        <nav class="container">
+            <ul>
+                <li><h1>¡PARA AYER!</h1></li>
+            </ul>
+            <ul>
+                <li><a href="#Inicio">Inicio</a></li>
+                <li><a href="#Proceso">Proceso</a></li>
+                <li><a href="#Creditos">Equipo</a></li>
+                <li><a href="#Juego" role="button" class="boton-violeta">Jugar</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container">
+        <section id="Inicio" class="portada">
+            <p class="etiqueta">TRABAJO FINAL · COMISIÓN 3</p>
+            <h1>¡PARA<br>AYER!</h1>
+            <h2>Del primer empleo al primer gran apuro.</h2>
+            <p class="presentacion">Buscar trabajo es una aventura. Sobrevivir al primer día también. Explorá dos experiencias sobre decisiones, oportunidades y urgencias en el mundo laboral.</p>
+            <div class="botones-portada">
+                <a href="#Minijuego" role="button" class="boton-violeta">Jugar ¡Para Ayer!</a>
+                <a href="#Aventura" role="button" class="outline boton-contorno">Explorar la aventura</a>
+            </div>
+            <p class="autores">Un proyecto de Nahuel Ruiz y Agustín Schlegel.</p>
+        </section>
+        <section id="Proceso">
+            <h2>Proceso de producción</h2>
+            <div class="etapas">
+                <article>
+                    <p class="nombre-etapa">Etapa 1 · Narrativa interactiva</p>
+                    <h3>Elegir un camino</h3>
+                    <p>La aventura gráfica <em>El lunes de las 50 pestañas</em> presenta la búsqueda del primer trabajo. Las decisiones llevan a empresas, start-ups o proyectos independientes y abren ocho finales posibles.</p>
+                    <p>La historia se organiza en 15 pantallas ilustradas, textos y botones. En p5.js, un estado indica qué escena mostrar y cada elección cambia el recorrido. Las imágenes y los sonidos acompañan la narración.</p>
+                    <a href="#Aventura">Conocer la aventura</a>
+                </article>
+                <article>
+                    <p class="nombre-etapa">Etapa 2 · Videojuego</p>
+                    <h3>Trabajar contra reloj</h3>
+                    <p>Retomamos la temática en <em>¡Para Ayer!</em>, un juego de clics ambientado en una oficina. El jefe encarga dos tareas urgentes: subir archivos y ordenar documentos antes de que se agote el tiempo.</p>
+                    <p>La programación orientada a objetos organiza el menú, las cinemáticas, los minijuegos y los resultados. Incorporamos imágenes de la oficina, un personaje y efectos de sonido.</p>
+                    <a href="#Clases">Ver las cuatro clases</a>
+                </article>
+                <article>
+                    <p class="nombre-etapa">Etapa 3 · Sitio web</p>
+                    <h3>Compartir el proyecto</h3>
+                    <p>Esta web reúne la temática, el proceso de producción, los integrantes del equipo y el acceso directo a ambas experiencias.</p>
+                    <p>Usamos HTML, CSS y una hoja de estilos propia. La paleta violeta y celeste mantiene la identidad del juego, con navegación por secciones y una presentación adaptable a distintos tamaños de pantalla.</p>
+                    <a href="#Juego">Ir a las experiencias</a>
+                </article>
+            </div>
+        </section>
+        <section id="Idea">
+            <h2>Idea</h2>
+            <p>Nuestra aventura gráfica se centra en la historia de una persona que busca su primer trabajo. La historia tiene distintos finales según las decisiones que toma el jugador frente a propuestas de trabajo y proyectos personales.</p>
+            <h2>Sobre el juego</h2>
+            <p>A partir de la idea original, desarrollamos un juego clicker ambientado en una oficina. El objetivo es completar las dos tareas que te asigna tu jefe antes de que se termine el tiempo.</p>
+        </section>
+        <section id="Desarrollo">
+            <h2>Desarrollo</h2>
+            <p>En la primera etapa hicimos la aventura gráfica, con 15 pantallas y ocho finales. En la segunda desarrollamos el videojuego con dos minijuegos. En esta tercera etapa integramos ambos trabajos en una página web utilizando Pico CSS.</p>
+            <details id="Clases" class="clases" open>
+                <summary>Cómo se organiza el videojuego: cuatro clases</summary>
+                <p>Estas cuatro clases de <em>¡Para Ayer!</em> distribuyen las responsabilidades del juego:</p>
+                <div class="fila-clases">
+                    <div class="clase">
+                        <code>GameManager</code>
+                        <p>Controla los estados y el flujo general: menú, créditos, cinemáticas, tareas, victoria, derrota y reinicio.</p>
+                    </div>
+                    <div class="clase">
+                        <code>Jefe</code>
+                        <p>Dibuja al jefe y muestra sus indicaciones según la tarea que está en curso.</p>
+                    </div>
+                </div>
+                <div class="fila-clases">
+                    <div class="clase">
+                        <code>Tarea</code>
+                        <p>Gestiona los dos minijuegos: tiempo disponible, progreso, clics y condiciones de victoria o derrota.</p>
+                    </div>
+                    <div class="clase">
+                        <code>ElementoVisual</code>
+                        <p>Representa los documentos del segundo minijuego: los dibuja, los mueve y detecta si recibieron un clic.</p>
+                    </div>
+                </div>
+            </details>
+        </section>
+        <section id="Juego">
+            <h2>Jugar al proyecto</h2>
+            <p>Podés jugar a las dos experiencias desde esta página.</p>
+            <article class="juego" id="Aventura">
+                <p class="etiqueta">AVENTURA GRÁFICA</p>
+                <h3>El lunes de las 50 pestañas</h3>
+                <p>Elegí entre las opciones de cada pantalla y descubrí los distintos finales de la historia.</p>
+                <div id="contenedor-aventura" class="contenedor-juego">
+                    <iframe id="frame-aventura" src="aventura/aventura.html" title="El lunes de las 50 pestañas" allow="autoplay" scrolling="no"></iframe>
+                </div>
+                <div class="acciones">
+                    <button type="button" id="btn-reiniciar-aventura" class="secondary outline">Reiniciar aventura</button>
+                </div>
+            </article>
+            <article class="juego" id="Minijuego">
+                <p class="etiqueta">VIDEOJUEGO</p>
+                <h3>¡Para Ayer!</h3>
+                <p>Seguí las indicaciones del jefe. En la primera tarea, completá la barra de carga haciendo clic; en la segunda, atrapá los documentos en movimiento antes de que se termine el tiempo.</p>
+                <div id="contenedor-juego" class="contenedor-juego">
+                    <iframe id="frame-juego" src="Juego/juego.html" title="¡Para Ayer!" allow="autoplay" scrolling="no"></iframe>
+                </div>
+                <div class="acciones">
+                    <button type="button" id="btn-reiniciar-juego" class="secondary outline">Reiniciar juego</button>
+                </div>
+            </article>
+        </section>
+        <section id="Creditos">
+            <h2>Créditos</h2>
+            <article class="creditos">
+                <h3>Nahuel Ruiz<br>Agustín Schlegel</h3>
+                <p>Autores de la aventura gráfica y el videojuego.</p>
+                <div class="dato"><span class="nombre-dato">Comisión</span><span>3</span></div>
+                <div class="dato"><span class="nombre-dato">Profesor</span><span>David Bedoian</span></div>
+                <div class="dato"><span class="nombre-dato">Tecnologías</span><span>p5.js, HTML, CSS</span></div>
+            </article>
+        </section>
+    </main>
+    <script>
+        document.getElementById("btn-reiniciar-aventura").addEventListener("click", () => {
+            const frame = document.getElementById("frame-aventura");
+            frame.src = frame.src;
+        });
+        document.getElementById("btn-reiniciar-juego").addEventListener("click", () => {
+            const frame = document.getElementById("frame-juego");
+            frame.src = frame.src;
+        });
+    </script>
+</body>
+</html>

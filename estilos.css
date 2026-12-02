@@ -1,0 +1,217 @@
+/* Colores y navegación */
+.barra {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 0;
+    background-color: #13171F;
+    border-bottom: 1px solid #34394A;
+}
+nav {
+    padding: 0.4rem 0;
+}
+nav h1 {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #A875FF;
+}
+nav a {
+    color: #DCE1EB;
+}
+nav a:hover { color: #A875FF; }
+.boton-violeta, nav .boton-violeta {
+    background-color: #6E00FF;
+    border-color: #6E00FF;
+    color: #fff;
+}
+.boton-violeta:hover, nav .boton-violeta:hover {
+    background-color: #5800CC;
+    border-color: #5800CC;
+    color: #ffffff;
+}
+section {
+    scroll-margin-top: 100px;
+    margin-bottom: 2.5rem;
+}
+h2 {
+    color: #00D2FF;
+}
+
+/* Cuadro de las cuatro clases */
+.clases {
+    padding: 1.25rem;
+    border: 1px solid #34394A;
+    border-radius: 12px;
+    background-color: #171B26;
+}
+.clases summary {
+    font-weight: bold;
+}
+.fila-clases {
+    display: flex;
+    gap: 1.75rem;
+}
+.clase {
+    width: 50%;
+    border-top: 1px solid #34394A;
+    padding-top: 0.9rem;
+}
+.clase code {
+    color: #00D2FF;
+    background-color: #252D3D;
+    border-radius: 12px;
+    padding: 0.4rem;
+}
+.clase p {
+    margin-top: 0.5rem;
+}
+
+/* Juegos */
+.juego {
+    background-color: #1B2030;
+    border: 1px solid #34394A;
+    border-radius: 12px;
+    box-shadow: none;
+    padding: 1.25rem;
+}
+.juego h3 {
+    margin-top: 0;
+    color: #F1F3FA;
+}
+.etiqueta {
+    color: #00D2FF;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+.contenedor-juego {
+    max-width: 800px;
+    width: 100%;
+    margin: 1.5rem auto;
+}
+.contenedor-juego iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 0;
+    border-radius: 6px;
+}
+#frame-aventura { aspect-ratio: 16 / 9; }
+#frame-juego { aspect-ratio: 2 / 1; }
+.acciones {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.acciones button { margin: 0; }
+.acciones a { color: #A875FF; }
+
+/* Créditos */
+#Creditos h2 { text-align: center; }
+.creditos {
+    max-width: 560px;
+    margin: 0 auto;
+    background-color: #1C1436;
+    border: 1px solid #50366D;
+    border-radius: 12px;
+    box-shadow: none;
+    padding: 1.5rem;
+}
+.creditos h3 { color: #F1F3FA; }
+.dato {
+    display: flex;
+    gap: 0.75rem;
+    border-top: 1px solid #50366D;
+    padding: 0.65rem 0;
+}
+@media (max-width: 768px) {
+    nav h1 { font-size: 1.1rem; }
+    nav { flex-direction: column; }
+    nav ul { margin: 0; }
+    nav a { font-size: 0.85rem; }
+    section { scroll-margin-top: 150px; }
+    .fila-clases { flex-direction: column; gap: 0; }
+    .clase { width: 100%; }
+    .acciones { align-items: flex-start; flex-direction: column; }
+
+}
+
+/* Portada */
+.portada {
+    text-align: center;
+    padding: 3rem 0;
+    max-width: 900px;
+    margin: 0 auto 3rem;
+}
+.portada h1 {
+    color: #A875FF;
+    font-family: system-ui, sans-serif;
+    font-size: clamp(3.7rem, 10vw, 6.6rem);
+    font-weight: 900;
+    line-height: 0.96;
+    margin: 1.25rem 0;
+}
+.portada h2 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #F1F3FA;
+}
+.presentacion {
+    max-width: 640px;
+    margin: 1rem auto;
+}
+.botones-portada {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    margin: 1.5rem 0 1rem;
+}
+.botones-portada a {
+    font-weight: bold;
+    border-radius: 10px;
+}
+.boton-contorno {
+    color: #DCE1EB;
+    border-color: #DCE1EB;
+}
+.autores { font-size: 0.85rem; }
+
+/* Proceso de producción */
+.etapas {
+    display: flex;
+    gap: 1rem;
+    align-items: stretch;
+}
+.etapas article {
+    width: 33.33%;
+    display: flex;
+    flex-direction: column;
+    background-color: #1B2030;
+    border: 1px solid #34394A;
+    border-radius: 12px;
+    box-shadow: none;
+    padding: 1.25rem;
+    margin-bottom: 0;
+}
+.etapas h3 { color: #F1F3FA; font-size: 1.15rem; }
+.nombre-etapa { color: #A875FF; font-size: 0.8rem; font-weight: bold; }
+.etapas article a { margin-top: auto; color: #A875FF; }
+#Clases, #Aventura, #Minijuego { scroll-margin-top: 100px; }
+@media (max-width: 768px) {
+    .portada { padding: 2rem 0; }
+    .botones-portada { flex-direction: column; align-items: center; }
+    .etapas { flex-direction: column; }
+    .etapas article { width: 100%; }
+    #Clases, #Aventura, #Minijuego { scroll-margin-top: 150px; }
+}
+
+/* Distribución de los datos de créditos */
+.dato span { width: 66%; }
+.dato .nombre-dato { width: 33%; }
+@media (max-width: 420px) {
+    .portada h1 { font-size: 3.5rem; }
+    nav a { font-size: 0.75rem; }
+}
